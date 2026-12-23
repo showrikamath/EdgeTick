@@ -48,6 +48,8 @@ The program does not control the LED or change its 230 V supply. The clamp senso
 The flowchart uses standard symbols: rounded terminators for start and stop, rectangles for processing, a parallelogram for file output, and a diamond for the stop decision.
 
 
+![Simulator screenshot](images/flowchart.png)
+
 
 
 
@@ -57,6 +59,8 @@ The flowchart uses standard symbols: rounded terminators for start and stop, rec
 
 The diagram shows the system path and the repeated software actions.
 
+
+![Simulator screenshot](images/mermaid.png)
 
 
 
